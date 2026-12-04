@@ -3,6 +3,8 @@
 ## Overview
 This is a console-based Cafe Management System implemented in C. It provides functionalities for both admin and customer interaction to manage a cafe's menu, take customer orders, and generate bills. The system uses a linked list data structure to maintain the menu items and current orders dynamically.
 
+**Built with:** C, GCC, linked lists, file I/O for saving the menu and admin password
+
 ## Features
 - Menu management by an admin (add, remove, update prices)
 - Admin authentication and password management
